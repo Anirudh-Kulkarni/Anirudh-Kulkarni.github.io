@@ -8,7 +8,7 @@ This repository (and website) showcases my work, research, and interests. Here�
 ## Sections
 
 ### Intro
-In this section, you’ll find an overview of my background, skills, and professional journey—combining my role as a Senior Technical Writer at MathWorks (cloud, containers, and agentic AI), my part-time MBA at Imperial College Business School, and my PhD and postdoctoral research in computational neuroscience.
+In this section, you’ll find an overview of my background, skills, and professional journey, combining my role as a Senior Technical Writer at MathWorks (cloud, containers, and agentic AI), my part-time MBA at Imperial College Business School, and my PhD and postdoctoral research in computational neuroscience.
 
 ### Portfolio
 Explore independent AI-assisted products ([AvoVibe](https://avovibe.lovable.app/) and [OVERREACT!](https://overreact-game.pages.dev/)) alongside selected enterprise product UX, documentation, information architecture, video production, and AI tooling work at MathWorks (`pages/portfolio.html`).
