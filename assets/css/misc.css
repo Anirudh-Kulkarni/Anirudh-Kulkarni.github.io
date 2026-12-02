@@ -1563,18 +1563,25 @@ input, select, textarea {
 			-webkit-transition: opacity 0.2s ease-in-out;
 			-ms-transition: opacity 0.2s ease-in-out;
 			transition: opacity 0.2s ease-in-out;
+			background-color: rgba(18, 21, 29, 0.65);
 			background-image: url("images/close.svg");
 			background-position: center;
 			background-repeat: no-repeat;
-			background-size: 3em;
-			height: 5em;
-			opacity: 0;
+			background-size: 2em;
+			border-radius: 50%;
+			cursor: pointer;
+			height: 3.25em;
+			opacity: 0.85;
 			position: absolute;
-			right: 0;
-			top: 0;
-			width: 5em;
-			z-index: 2;
+			right: 0.75em;
+			top: 0.75em;
+			width: 3.25em;
+			z-index: 4;
 		}
+
+			.poptrox-popup .closer:hover {
+				opacity: 1;
+			}
 
 		.poptrox-popup .nav-previous,
 		.poptrox-popup .nav-next {
@@ -1609,11 +1616,11 @@ input, select, textarea {
 		}
 
 		.poptrox-popup .caption {
-			padding: 2em 2em 0.1em 2em ;
-			background-image: -moz-linear-gradient(to top, rgba(16,16,16,0.45) 25%, rgba(16,16,16,0) 100%);
-			background-image: -webkit-linear-gradient(to top, rgba(16,16,16,0.45) 25%, rgba(16,16,16,0) 100%);
-			background-image: -ms-linear-gradient(to top, rgba(16,16,16,0.45) 25%, rgba(16,16,16,0) 100%);
-			background-image: linear-gradient(to top, rgba(16,16,16,0.45) 25%, rgba(16,16,16,0) 100%);
+			padding: 2em 2em 0.5em 2em ;
+			background-image: -moz-linear-gradient(to top, rgba(16,16,16,0.85) 35%, rgba(16,16,16,0) 100%);
+			background-image: -webkit-linear-gradient(to top, rgba(16,16,16,0.85) 35%, rgba(16,16,16,0) 100%);
+			background-image: -ms-linear-gradient(to top, rgba(16,16,16,0.85) 35%, rgba(16,16,16,0) 100%);
+			background-image: linear-gradient(to top, rgba(16,16,16,0.85) 35%, rgba(16,16,16,0) 100%);
 			bottom: 0;
 			cursor: default;
 			left: 0;
@@ -1678,7 +1685,7 @@ input, select, textarea {
 		@media screen and (max-width: 980px) {
 
 			.poptrox-popup .closer {
-				background-size: 3em;
+				background-size: 1.8em;
 			}
 
 			.poptrox-popup .nav-previous,
@@ -1695,10 +1702,17 @@ input, select, textarea {
 			}
 
 			.poptrox-popup .caption {
-				display: none !important;
+				padding: 1.25em 1.25em 0.5em 1.25em;
+				font-size: 0.85em;
 			}
 
-			.poptrox-popup .closer,
+			.poptrox-popup .closer {
+				height: 2.75em;
+				width: 2.75em;
+				background-size: 1.4em;
+				opacity: 0.9 !important;
+			}
+
 			.poptrox-popup .nav-previous,
 			.poptrox-popup .nav-next {
 				display: none !important;
@@ -1963,19 +1977,15 @@ input, select, textarea {
 		}
 
 		#header.alt {
-			-moz-transition: opacity 2.5s ease;
-			-webkit-transition: opacity 2.5s ease;
-			-ms-transition: opacity 2.5s ease;
-			transition: opacity 2.5s ease;
-			-moz-transition-delay: 0.75s;
-			-webkit-transition-delay: 0.75s;
-			-ms-transition-delay: 0.75s;
-			transition-delay: 0.75s;
+			-moz-transition: opacity 0.25s ease;
+			-webkit-transition: opacity 0.25s ease;
+			-ms-transition: opacity 0.25s ease;
+			transition: opacity 0.25s ease;
 			-moz-animation: none;
 			-webkit-animation: none;
 			-ms-animation: none;
 			animation: none;
-			background-color: transparent;
+			background-color: rgba(24, 28, 46, 0.65);
 			box-shadow: none;
 			position: absolute;
 		}
@@ -2005,7 +2015,7 @@ input, select, textarea {
 			}
 
 		body.is-preload #header.alt {
-			opacity: 0;
+			opacity: 1;
 		}
 
 		@media screen and (max-width: 1680px) {

@@ -8,7 +8,8 @@
 	<head>
 		<title>Anirudh Kulkarni</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="icon" type="image/svg+xml" href="images/brain.svg" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<style>
@@ -18,17 +19,39 @@
 		  border: none;
 		  text-align: left;
 		  outline: none;
+		  white-space: normal;
+		  height: auto;
+		  line-height: 1.5;
+		  padding: 0.75rem 2.75rem 0.75rem 1.25rem;
+		  margin-top: 0.65rem;
+		  position: relative;
 		}
 
-		.active, .collapsible:hover {
-		  background-color: #555;
+		.collapsible::after {
+		  content: '+';
+		  position: absolute;
+		  right: 1.15rem;
+		  top: 50%;
+		  transform: translateY(-50%);
+		  font-size: 1.15rem;
+		  font-weight: 300;
+		  letter-spacing: 0;
+		  opacity: 0.85;
+		}
+
+		.collapsible.active::after {
+		  content: '−';
+		}
+
+		.collapsible.active, .collapsible:hover {
+		  background-color: rgba(255, 255, 255, 0.14);
 		}
 
 		.content_in {
 		  display: none;
 		  overflow: hidden;
-		  text-align: justify;
-		  padding-top: 1.25rem;
+		  text-align: left;
+		  padding: 1.1rem 0.25rem 0.5rem 0.25rem;
 		}
 
 		.content_in p {
@@ -43,28 +66,54 @@
 		  margin-bottom: 0.4rem;
 		}
 
-
-		/* Create four equal columns that floats next to each other */
-		.column25 {
-		  float: left;
-		  width: 20%;
-		  padding: 10px;
+		.intro-row {
+		  display: flex;
+		  align-items: flex-start;
+		  gap: 1.5rem;
+		  margin-bottom: 1.25rem;
 		}
 
-		.column75 {
-		  float: left;
-		  width: 65%;
-		  padding: 10px;
+		.intro-text {
+		  flex: 1;
+		  min-width: 0;
 		}
 
-		/* Clear floats after the columns */
-		.row:after {
-		  content: "";
-		  display: table;
-		  clear: both;
+		.intro-text p {
+		  margin-bottom: 0;
 		}
 
+		.intro-photo {
+		  flex: 0 0 150px;
+		}
 
+		.intro-photo img {
+		  display: block;
+		  width: 150px;
+		  max-width: 100%;
+		  height: auto;
+		  border-radius: 6px;
+		}
+
+		@media screen and (max-width: 600px) {
+		  .intro-row {
+		    flex-direction: column-reverse;
+		    align-items: center;
+		    gap: 1.25rem;
+		  }
+
+		  .intro-photo {
+		    flex: 0 0 auto;
+		  }
+
+		  .intro-photo img {
+		    width: 140px;
+		  }
+
+		  .collapsible {
+		    letter-spacing: 0.12rem;
+		    padding: 0.7rem 2.5rem 0.7rem 1rem;
+		  }
+		}
 		</style>
 	</head>
 	<body class="is-preload">
@@ -105,13 +154,14 @@
 							<article id="intro">
 								<h2 class="major">Intro</h2>
 
-<div class="row">
-								<div class = "column75">
-								<p>👋 Hi there, I’m Anirudh (Ani). I am a computational neuroscientist turned tech and product specialist, currently pursuing an MBA at Imperial College Business School. At <a href="https://uk.mathworks.com/" target="_blank">MathWorks</a>, I work with engineering, UX, and product marketing teams on the user experience, workflows, and documentation for agentic AI and cloud products (the MATLAB Agentic Toolkit, AWS, Azure, and Docker). Explore my <a href="pages/writing.html">portfolio</a> to see selected work.</p>
-
-</div>
-<div class="main column25"><img src="images/pic01.jpg" alt="Profile picture of Ani" style="width:150px;height:auto;border-radius:4px;"/></div>
-</div>
+								<div class="intro-row">
+									<div class="intro-text">
+										<p>👋 Hi there, I’m Anirudh (Ani). I am a computational neuroscientist turned tech and product specialist, currently pursuing an MBA at Imperial College Business School. At <a href="https://uk.mathworks.com/" target="_blank">MathWorks</a>, I work with engineering, UX, and product marketing teams on the user experience, workflows, and documentation for agentic AI and cloud products (the MATLAB Agentic Toolkit, AWS, Azure, and Docker). Explore my <a href="pages/writing.html">portfolio</a> to see selected work.</p>
+									</div>
+									<div class="intro-photo">
+										<img src="images/pic01.jpg" alt="Profile picture of Ani" />
+									</div>
+								</div>
 
 
 								<button type="button" class="collapsible">Agentic AI, Cloud, and Product UX</button>
@@ -197,17 +247,13 @@
 
 								<script>
 									var coll = document.getElementsByClassName("collapsible");
-									var i;
-
-									for (i = 0; i < coll.length; i++) {
+									for (var i = 0; i < coll.length; i++) {
+									  coll[i].setAttribute("aria-expanded", "false");
 									  coll[i].addEventListener("click", function() {
-									    this.classList.toggle("active");
+									    var isOpen = this.classList.toggle("active");
+									    this.setAttribute("aria-expanded", isOpen ? "true" : "false");
 									    var content = this.nextElementSibling;
-									    if (content.style.display === "block") {
-									      content.style.display = "none";
-									    } else {
-									      content.style.display = "block";
-									    }
+									    content.style.display = isOpen ? "block" : "none";
 									  });
 									}
 								</script>
@@ -246,13 +292,13 @@
 									<input type="hidden" name="_captcha" value="false">
 									<ul class="actions">
 										<li><input type="submit" value="Submit" class="primary" /></li>
-										<li><input type="reset" value="Cancel" onclick="location.hash='';" /></li>
+										<li><input type="reset" value="Cancel" onclick="document.getElementById('form-status').innerHTML=''; location.hash='';" /></li>
 									</ul>
 									<div id="form-status"></div>
 								</form>
 
 								<ul class="icons">
-									<li><a href="https://www.linkedin.com/in/anirkulk/" class="icon brands fa-linkedin" title="LinkedIn" target="_blank"><span class="label">Linkedin</span></a></li>
+									<li><a href="https://www.linkedin.com/in/anirkulk/" class="icon brands fa-linkedin" title="LinkedIn" target="_blank"><span class="label">LinkedIn</span></a></li>
 									<li><a href="https://github.com/Anirudh-Kulkarni" class="icon brands fa-github" title="GitHub" target="_blank"><span class="label">GitHub</span></a></li>
 									<li><a href="https://medium.com/@vigyaan" class="icon brands fa-medium-m" title="Medium" target="_blank"><span class="label">Medium</span></a></li>
 									<li><a href="https://scholar.google.com/citations?user=HeuzifMAAAAJ&hl=en" class="icon solid fa-graduation-cap" title="Google Scholar" target="_blank"><span class="label">Google Scholar</span></a></li>

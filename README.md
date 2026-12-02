@@ -1,7 +1,7 @@
 # Portfolio Website
 
 
-👋 Hi there, I’m Anirudh (Ani) Kulkarni. Welcome to the repository powering my website https://anirudh-kulkarni.github.io. This site showcases my work, research, and interests. Inside this repository, you will find all the different HTML pages and the CSS and Javascript pages that support it. My website is heavily insprired by [HTML5 UP](https://html5up.net) and I am very grateful to them for it.
+👋 Hi there, I’m Anirudh (Ani) Kulkarni. Welcome to the repository powering my website https://anirudh-kulkarni.github.io. This site showcases my work, research, and interests. Inside this repository, you will find all the HTML, CSS, and JavaScript files that support it. My website is heavily inspired by [HTML5 UP](https://html5up.net) and I am very grateful to them for it.
 
 This repository (and website) showcases my work, research, and interests. Here’s a brief overview of what you can find:
 
@@ -10,10 +10,10 @@ This repository (and website) showcases my work, research, and interests. Here�
 ### Intro
 In this section, you’ll find an overview of my background, skills, and professional journey—combining my role as a Senior Technical Writer at MathWorks (cloud, containers, and agentic AI), my part-time MBA at Imperial College Business School, and my PhD and postdoctoral research in computational neuroscience.
 
-### Technical Writing
-Explore selected work samples from my documentation, information architecture, video production, and AI tooling work at MathWorks (`pages/writing.html`).
+### Portfolio
+Explore selected work samples from my documentation, product UX, information architecture, video production, and AI tooling work at MathWorks (`pages/writing.html`).
 
-### Projects
+### Data Science
 Explore my data science and software projects (`pages/projects.html`), where I showcase work across machine learning, NLP, and web applications with links to GitHub repositories.
 
 ### Research
