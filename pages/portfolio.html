@@ -21,31 +21,42 @@
 			max-width: none;
 		}
 		.section-divider {
-			background-color: #1f243b;
+			background-color: #1c2033;
 			border-top: 1px solid rgba(255, 255, 255, 0.12);
 			border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-			padding: 3em 0 2.25em 0;
+			padding: 2.75rem 7rem 2.25rem 7rem;
 		}
-		.section-divider .inner {
-			margin: 0 auto;
-			max-width: 65em;
-			width: calc(100% - 6em);
+		.section-divider-inner {
+			margin: 0;
+			max-width: 56rem;
+			width: 100%;
 		}
-		.section-divider header.major {
-			width: auto;
-			max-width: 100%;
-		}
-		.section-divider header.major > :first-child {
-			width: auto;
-			max-width: 100%;
-			white-space: normal;
+		.section-divider .section-kicker {
+			display: inline-block;
+			font-size: 0.72rem;
+			font-weight: 600;
+			letter-spacing: 0.2em;
+			text-transform: uppercase;
+			color: #9bf1ff;
+			margin-bottom: 0.45rem;
 		}
 		.section-divider h2 {
-			margin: 0 0 0.5em 0;
+			margin: 0 0 0.6rem 0;
+			font-size: 1.55rem;
+			line-height: 1.35;
+			white-space: normal;
+		}
+		.section-divider h2:after {
+			content: '';
+			display: block;
+			width: 3.5rem;
+			height: 2px;
+			background-color: #9bf1ff;
+			margin-top: 0.55rem;
 		}
 		.section-divider p {
 			margin: 0;
-			color: rgba(255, 255, 255, 0.85);
+			color: rgba(255, 255, 255, 0.78);
 		}
 		#banner ul.actions {
 			flex-wrap: wrap;
@@ -62,12 +73,19 @@
 			background: rgba(255, 255, 255, 0.16);
 			margin-bottom: 0.9em;
 		}
+		@media screen and (max-width: 1680px) {
+			.section-divider {
+				padding: 2.5rem 5rem 2rem 5rem;
+			}
+		}
+		@media screen and (max-width: 1280px) {
+			.section-divider {
+				padding: 2.25rem 4rem 1.85rem 4rem;
+			}
+		}
 		@media screen and (max-width: 736px) {
 			.section-divider {
-				padding: 2.25em 0 1.75em 0;
-			}
-			.section-divider .inner {
-				width: calc(100% - 3em);
+				padding: 2rem 2rem 1.75rem 2rem;
 			}
 		}
 		</style>
@@ -102,10 +120,9 @@
 
 				<!-- Section 1: Independent AI-Assisted Products & Prototypes -->
 					<section class="section-divider" id="ai-products">
-						<div class="inner">
-							<header class="major">
-								<h2>AI-Assisted Products &amp; Prototypes</h2>
-							</header>
+						<div class="section-divider-inner">
+							<span class="section-kicker">01 &middot; Independent Builds</span>
+							<h2>AI-Assisted Products &amp; Prototypes</h2>
 							<p>Independent 0-to-1 web apps built end-to-end, combining user research, product scoping, UX design, and agentic AI engineering.</p>
 						</div>
 					</section>
@@ -140,10 +157,9 @@
 
 				<!-- Section 2: Enterprise Product UX & Documentation (MathWorks) -->
 					<section class="section-divider" id="enterprise-work">
-						<div class="inner">
-							<header class="major">
-								<h2>Enterprise Product UX &amp; Documentation (MathWorks)</h2>
-							</header>
+						<div class="section-divider-inner">
+							<span class="section-kicker">02 &middot; Enterprise Work</span>
+							<h2>Product UX &amp; Documentation (MathWorks)</h2>
 							<p>Selected workflow guides, UX copy, information architecture redesigns, and video walkthroughs for agentic AI and cloud products.</p>
 						</div>
 					</section>
