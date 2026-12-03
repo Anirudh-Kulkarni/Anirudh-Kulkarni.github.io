@@ -1,6 +1,6 @@
 <!DOCTYPE HTML>
 <!--
-	Story by HTML5 UP
+	Forty by HTML5 UP
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
@@ -13,79 +13,170 @@
 		<link rel="stylesheet" href="../assets/css/blog.css" />
 		<noscript><link rel="stylesheet" href="../assets/css/blog-noscript.css" /></noscript>
 		<style>
-		.content {
-			text-align: left;
-		}
-		.spotlight2.style1 .content {
-			width: 100%;
-			max-width: none;
-		}
-		.section-divider {
-			background-color: #1c2033;
-			border-top: 1px solid rgba(255, 255, 255, 0.12);
-			border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-			padding: 2.75rem 7rem 2.25rem 7rem;
-		}
-		.section-divider-inner {
-			margin: 0;
-			max-width: 56rem;
-			width: 100%;
-		}
-		.section-divider .section-kicker {
-			display: inline-block;
-			font-size: 0.72rem;
-			font-weight: 600;
-			letter-spacing: 0.2em;
-			text-transform: uppercase;
-			color: #9bf1ff;
-			margin-bottom: 0.45rem;
-		}
-		.section-divider h2 {
-			margin: 0 0 0.6rem 0;
-			font-size: 1.55rem;
-			line-height: 1.35;
-			white-space: normal;
-		}
-		.section-divider h2:after {
-			content: '';
-			display: block;
-			width: 3.5rem;
-			height: 2px;
-			background-color: #9bf1ff;
-			margin-top: 0.55rem;
-		}
-		.section-divider p {
-			margin: 0;
-			color: rgba(255, 255, 255, 0.78);
+		#main {
+			background-color: #242943;
 		}
 		#banner ul.actions {
 			flex-wrap: wrap;
 			row-gap: 0.75em;
 		}
-		.portfolio-tag {
+		.portfolio-section {
+			max-width: 78rem;
+			width: calc(100% - 6rem);
+			margin: 0 auto;
+			padding: 4.5rem 0 2rem 0;
+		}
+		.portfolio-section + .portfolio-section {
+			border-top: 1px solid rgba(255, 255, 255, 0.12);
+			margin-top: 2.5rem;
+			padding-top: 4.5rem;
+		}
+		.portfolio-section:last-child {
+			padding-bottom: 4.5rem;
+		}
+		.section-heading {
+			margin-bottom: 2.5rem;
+			max-width: 52rem;
+		}
+		.section-kicker {
 			display: inline-block;
-			font-size: 0.72em;
+			font-size: 0.74rem;
 			font-weight: 600;
-			letter-spacing: 0.16em;
+			letter-spacing: 0.22em;
 			text-transform: uppercase;
-			padding: 0.25em 0.75em;
+			color: #9bf1ff;
+			margin-bottom: 0.5rem;
+		}
+		.section-heading h2 {
+			margin: 0 0 0.75rem 0;
+			font-size: 2rem;
+			line-height: 1.25;
+			white-space: normal;
+		}
+		.section-heading h2:after {
+			content: '';
+			display: block;
+			width: 3.5rem;
+			height: 3px;
+			background-color: #9bf1ff;
+			margin-top: 0.65rem;
+		}
+		.section-heading p {
+			margin: 0;
+			color: rgba(255, 255, 255, 0.8);
+			font-size: 1rem;
+			line-height: 1.65;
+		}
+		.cards-grid {
+			display: grid;
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 2rem;
+		}
+		.project-card {
+			background: rgba(255, 255, 255, 0.045);
+			border: 1px solid rgba(255, 255, 255, 0.12);
+			border-top: 4px solid #6fc3df;
+			border-radius: 6px;
+			overflow: hidden;
+			display: flex;
+			flex-direction: column;
+			transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+		}
+		.project-card:hover {
+			transform: translateY(-3px);
+			background: rgba(255, 255, 255, 0.065);
+			border-color: rgba(255, 255, 255, 0.22);
+		}
+		.project-card.accent-sage { border-top-color: #67c598; }
+		.project-card.accent-blue { border-top-color: #7ea3f0; }
+		.project-card.accent-cyan { border-top-color: #6fc3df; }
+		.project-card.accent-purple { border-top-color: #9f93d8; }
+		.project-card.accent-coral { border-top-color: #ec8d81; }
+		.project-card.accent-amber { border-top-color: #e7b788; }
+		.card-preview {
+			display: block;
+			aspect-ratio: 16 / 10;
+			overflow: hidden;
+			border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+			background: #171b2d;
+		}
+		.card-preview img {
+			display: block;
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			transition: transform 0.35s ease;
+		}
+		.project-card:hover .card-preview img {
+			transform: scale(1.03);
+		}
+		.card-body {
+			padding: 2rem;
+			display: flex;
+			flex-direction: column;
+			flex: 1;
+			text-align: left;
+		}
+		.card-tag {
+			display: inline-block;
+			align-self: flex-start;
+			font-size: 0.7rem;
+			font-weight: 600;
+			letter-spacing: 0.15em;
+			text-transform: uppercase;
+			padding: 0.25rem 0.65rem;
 			border-radius: 3px;
-			background: rgba(255, 255, 255, 0.16);
-			margin-bottom: 0.9em;
+			background: rgba(155, 241, 255, 0.12);
+			color: #9bf1ff;
+			margin-bottom: 0.85rem;
 		}
-		@media screen and (max-width: 1680px) {
-			.section-divider {
-				padding: 2.5rem 5rem 2rem 5rem;
-			}
+		.project-card h3 {
+			margin: 0 0 1rem 0;
+			font-size: 1.3rem;
+			line-height: 1.35;
+			letter-spacing: 0.06em;
 		}
-		@media screen and (max-width: 1280px) {
-			.section-divider {
-				padding: 2.25rem 4rem 1.85rem 4rem;
+		.project-card p {
+			margin: 0 0 0.9rem 0;
+			font-size: 0.94rem;
+			line-height: 1.65;
+			color: rgba(255, 255, 255, 0.88);
+		}
+		.project-card p strong {
+			color: #ffffff;
+		}
+		.card-footer {
+			margin-top: auto;
+			padding-top: 1.15rem;
+		}
+		.card-footer ul.actions {
+			margin-bottom: 0;
+		}
+		@media screen and (max-width: 980px) {
+			.cards-grid {
+				grid-template-columns: 1fr;
 			}
 		}
 		@media screen and (max-width: 736px) {
-			.section-divider {
-				padding: 2rem 2rem 1.75rem 2rem;
+			.portfolio-section {
+				width: calc(100% - 3rem);
+				padding: 3rem 0 1.5rem 0;
+			}
+			.portfolio-section + .portfolio-section {
+				margin-top: 1.5rem;
+				padding-top: 3rem;
+			}
+			.portfolio-section:last-child {
+				padding-bottom: 3rem;
+			}
+			.section-heading {
+				margin-bottom: 1.75rem;
+			}
+			.section-heading h2 {
+				font-size: 1.55rem;
+			}
+			.card-body {
+				padding: 1.5rem;
 			}
 		}
 		</style>
@@ -107,10 +198,10 @@
 							</header>
 							<div class="content">
 								<p>At <a href="https://uk.mathworks.com/" target="_blank">MathWorks</a>, I partner with engineering, UX, and product marketing teams on agentic AI and cloud products. Independently, I also build live AI-assisted consumer products from problem discovery to deployment.<br /><br />
-								Explore my independent AI-assisted products and enterprise UX &amp; documentation samples below.</p>
+								Explore my independent AI-assisted products and product work below.</p>
 								<ul class="actions">
 									<li><a href="#ai-products" class="button next scrolly">AI-Assisted Products</a></li>
-									<li><a href="#enterprise-work" class="button scrolly">MathWorks Work</a></li>
+									<li><a href="#product-work" class="button scrolly">Product Work</a></li>
 								</ul>
 							</div>
 						</div>
@@ -119,126 +210,162 @@
 				<div id="main">
 
 				<!-- Section 1: Independent AI-Assisted Products & Prototypes -->
-					<section class="section-divider" id="ai-products">
-						<div class="section-divider-inner">
+					<section class="portfolio-section" id="ai-products">
+						<div class="section-heading">
 							<span class="section-kicker">01 &middot; Independent Builds</span>
 							<h2>AI-Assisted Products &amp; Prototypes</h2>
 							<p>Independent 0-to-1 web apps built end-to-end, combining user research, product scoping, UX design, and agentic AI engineering.</p>
 						</div>
-					</section>
 
-				<!-- AI Product 1: AvoVibe -->
-					<section class="spotlight2 style1 orient-right content-align-left" id="avovibe">
-						<div class="content" style="background-color:#2d6d4e;">
-							<span class="portfolio-tag">Consumer Wellness PWA &middot; Lovable</span>
-							<h2>AvoVibe: Everyday Energy &amp; Habit Check-in</h2>
-							<p><strong>The user problem:</strong> Most wellness and fitness apps demand upfront sign-ups, obsessive calorie/macro tracking, and rigid streaks that trigger guilt and rapid churn for everyday users who just want steadier daily energy.</p>
-							<p><strong>The process &amp; UX craft:</strong> Built in Lovable using an evidence-first vibe-coding workflow: validating real user frustrations from community discussions before prompting, locking a tight v1 scope (one user, one action, one outcome), observing testers silently without hints, and iterating one focused fix at a time. Designed specifically to lower friction and prevent streak burnout: a 5-step <em>Vibe Check</em> quiz, guest-first local persistence (no account wall), <em>Recovery Mode</em> (2 protected off-days per week), tailored micro-goals, 30-second retro pixel-arcade break games, and clearly labelled social/monetization concepts (co-op quests and squad pledges).</p>
-							<p><strong>The outcome:</strong> A live, installable Progressive Web App with a cohesive retro pixel-arcade meets neo-brutalist design system, personalized energy scoring, daily habit sliders, calendar heatmap, and quick science reads.</p>
-							<ul class="actions stacked">
-								<li><a href="https://avovibe.lovable.app/" class="button" target="_blank">Try Live App (AvoVibe)</a></li>
-							</ul>
+						<div class="cards-grid">
+
+							<!-- AI Product 1: AvoVibe -->
+							<article class="project-card accent-sage" id="avovibe">
+								<a href="https://avovibe.lovable.app/" class="card-preview" target="_blank" aria-label="Open AvoVibe live app">
+									<img src="../images/projects/thumbs/avovibe.jpg" alt="AvoVibe daily energy and habit check-in app" style="object-position: center 20%;" />
+								</a>
+								<div class="card-body">
+									<span class="card-tag">Consumer Wellness PWA &middot; Lovable</span>
+									<h3>AvoVibe: Everyday Energy &amp; Habit Check-in</h3>
+									<p><strong>The user problem:</strong> Most wellness and fitness apps demand upfront sign-ups, obsessive calorie/macro tracking, and rigid streaks that trigger guilt and rapid churn for everyday users who just want steadier daily energy.</p>
+									<p><strong>The process &amp; UX craft:</strong> Built in Lovable using an evidence-first vibe-coding workflow: validating real user frustrations from community discussions before prompting, locking a tight v1 scope (one user, one action, one outcome), observing testers silently without hints, and iterating one focused fix at a time. Designed specifically to lower friction and prevent streak burnout: a 5-step <em>Vibe Check</em> quiz, guest-first local persistence (no account wall), <em>Recovery Mode</em> (2 protected off-days per week), tailored micro-goals, 30-second retro pixel-arcade break games, and clearly labelled social/monetization concepts (co-op quests and squad pledges).</p>
+									<p><strong>The outcome:</strong> A live, installable Progressive Web App with a cohesive retro pixel-arcade meets neo-brutalist design system, personalized energy scoring, daily habit sliders, calendar heatmap, and quick science reads.</p>
+									<div class="card-footer">
+										<ul class="actions">
+											<li><a href="https://avovibe.lovable.app/" class="button small" target="_blank">Try Live App</a></li>
+										</ul>
+									</div>
+								</div>
+							</article>
+
+							<!-- AI Product 2: OVERREACT! -->
+							<article class="project-card accent-blue" id="overreact">
+								<a href="https://overreact-game.pages.dev/" class="card-preview" target="_blank" aria-label="Play OVERREACT live game">
+									<img src="../images/projects/thumbs/overreact.jpg" alt="OVERREACT Periodic Table strategy card game" />
+								</a>
+								<div class="card-body">
+									<span class="card-tag">EdTech Strategy Game PWA &middot; Cloudflare Pages</span>
+									<h3>OVERREACT!: Clash of the Elements</h3>
+									<p><strong>The user problem:</strong> High-school chemistry is often taught through rote memorization of symbols, atomic numbers, and periodic trends instead of building genuine intuition for how elements behave in the real world.</p>
+									<p><strong>The process &amp; game design:</strong> Designed from first principles around <em>pure stealth learning</em>, making 100% real chemistry the actual rulebook (conductivity, melting point, reactivity, 30 real chemical bonds and alloys, hazards/counters, and mnemonic hero names like <em>Nate</em> for Na, <em>Wolfgang</em> for W, and <em>Auron</em> for Au). Deliberately solved key game-design pitfalls early: avoiding "higher atomic number = stronger" so foundational elements (H, C, O, Fe) shine while superheavies are volatile, sticking to authentic periodic family names rather than invented fantasy jargon, and using simultaneous reveals so 1–8 players stay engaged with zero waiting.</p>
+									<p><strong>The outcome:</strong> Shipped as a 100%-offline PWA on Cloudflare Pages with Solo AI bluffing bots, local Pass-and-Play, Online 4-letter room multiplayer, a 118-element trilogy architecture (77+ illustrated heroes live), printable rules and a 7-chapter Science Booklet, plus a Print-and-Play tabletop bridge. Built via a multimodal AI pipeline (Antigravity for code + Google Flow / Veo for custom hero portraits and animations under strict quality and cost guardrails).</p>
+									<div class="card-footer">
+										<ul class="actions">
+											<li><a href="https://overreact-game.pages.dev/" class="button small" target="_blank">Play Live Game</a></li>
+										</ul>
+									</div>
+								</div>
+							</article>
+
 						</div>
 					</section>
 
-				<!-- AI Product 2: OVERREACT! -->
-					<section class="spotlight2 style1 orient-left content-align-left" id="overreact">
-						<div class="content" style="background-color:#395591;">
-							<span class="portfolio-tag">EdTech Strategy Game PWA &middot; Cloudflare Pages</span>
-							<h2>OVERREACT!: Clash of the Elements</h2>
-							<p><strong>The user problem:</strong> High-school chemistry is often taught through rote memorization of symbols, atomic numbers, and periodic trends instead of building genuine intuition for how elements behave in the real world.</p>
-							<p><strong>The process &amp; game design:</strong> Designed from first principles around <em>pure stealth learning</em>, making 100% real chemistry the actual rulebook (conductivity, melting point, reactivity, 30 real chemical bonds and alloys, hazards/counters, and mnemonic hero names like <em>Nate</em> for Na, <em>Wolfgang</em> for W, and <em>Auron</em> for Au). Deliberately solved key game-design pitfalls early: avoiding "higher atomic number = stronger" so foundational elements (H, C, O, Fe) shine while superheavies are volatile, sticking to authentic periodic family names rather than invented fantasy jargon, and using simultaneous reveals so 1–8 players stay engaged with zero waiting.</p>
-							<p><strong>The outcome:</strong> Shipped as a 100%-offline PWA on Cloudflare Pages with Solo AI bluffing bots, local Pass-and-Play, Online 4-letter room multiplayer, a 118-element trilogy architecture (77+ illustrated heroes live), printable rules and a 7-chapter Science Booklet, plus a Print-and-Play tabletop bridge. Built via a multimodal AI pipeline (Antigravity for code + Google Flow / Veo for custom hero portraits and animations under strict quality and cost guardrails).</p>
-							<ul class="actions stacked">
-								<li><a href="https://overreact-game.pages.dev/" class="button" target="_blank">Play Live Game (OVERREACT!)</a></li>
-							</ul>
+				<!-- Section 2: Product Work -->
+					<section class="portfolio-section" id="product-work">
+						<div class="section-heading">
+							<span class="section-kicker">02 &middot; Product UX &amp; Technical Communication</span>
+							<h2>Product Work</h2>
+							<p>Selected product UX, workflow architecture, documentation, and video walkthroughs for agentic AI and cloud products at MathWorks.</p>
 						</div>
-					</section>
 
-				<!-- Section 2: Enterprise Product UX & Documentation (MathWorks) -->
-					<section class="section-divider" id="enterprise-work">
-						<div class="section-divider-inner">
-							<span class="section-kicker">02 &middot; Enterprise Work</span>
-							<h2>Product UX &amp; Documentation (MathWorks)</h2>
-							<p>Selected workflow guides, UX copy, information architecture redesigns, and video walkthroughs for agentic AI and cloud products.</p>
-						</div>
-					</section>
+						<div class="cards-grid">
 
-				<!-- Sample 1: MATLAB Agentic Toolkit -->
-					<section class="spotlight2 style1 orient-right content-align-left" id="first">
-						<div class="content" style="background-color:#226b84;">
-							<h2>MATLAB Agentic Toolkit</h2>
-							<p><strong>The workflow:</strong> This open-source GitHub repository introduces the MATLAB Agentic Toolkit, explains how to install and configure MATLAB skills, and helps users build agentic AI workflows.</p>
-							<p><strong>The user problem:</strong> AI coding assistants (like Claude and Codex) are much more useful for engineers and scientists when they understand how to write, test, and run MATLAB code properly. The MATLAB Agentic Toolkit gives AI assistants ready-made MATLAB skills so users can automate engineering tasks with natural-language prompts.</p>
-							<p><strong>My impact:</strong> I restructured and edited the repository documentation, improved the skills catalogue, and simplified the setup instructions so users can get started quickly.</p>
-							<ul class="actions stacked">
-								<li><a href="https://github.com/matlab/matlab-agentic-toolkit" class="button" target="_blank">View GitHub Repository</a></li>
-							</ul>
-						</div>
-					</section>
+							<!-- Sample 1: MATLAB Agentic Toolkit -->
+							<article class="project-card accent-cyan" id="first">
+								<div class="card-body">
+									<span class="card-tag">Agentic AI &middot; Open Source</span>
+									<h3>MATLAB Agentic Toolkit</h3>
+									<p><strong>The workflow:</strong> This open-source GitHub repository introduces the MATLAB Agentic Toolkit, explains how to install and configure MATLAB skills, and helps users build agentic AI workflows.</p>
+									<p><strong>The user problem:</strong> AI coding assistants (like Claude and Codex) are much more useful for engineers and scientists when they understand how to write, test, and run MATLAB code properly. The MATLAB Agentic Toolkit gives AI assistants ready-made MATLAB skills so users can automate engineering tasks with natural-language prompts.</p>
+									<p><strong>My impact:</strong> I restructured and edited the repository documentation, improved the skills catalogue, and simplified the setup instructions so users can get started quickly.</p>
+									<div class="card-footer">
+										<ul class="actions">
+											<li><a href="https://github.com/matlab/matlab-agentic-toolkit" class="button small" target="_blank">View GitHub Repository</a></li>
+										</ul>
+									</div>
+								</div>
+							</article>
 
-				<!-- Sample 2: Containers Category Redesign -->
-					<section class="spotlight2 style1 orient-left content-align-left">
-						<div class="content" style="background-color:#554a8a;">
-							<h2>MATLAB in Containers</h2>
-							<p><strong>The workflow:</strong> This landing page explains how to deploy MATLAB in Docker containers across desktop, server, and cloud environments, using either prebuilt images or custom setups.</p>
-							<p><strong>The user problem:</strong> Running software on different computers often causes setup problems because each machine has different settings. Containers solve this by packaging MATLAB with only the exact libraries it needs. With containers, users can run the exact same MATLAB setup on a laptop, a server, or the cloud, and plug MATLAB directly into automated testing (CI/CD) pipelines.</p>
-							<p><strong>My impact:</strong> I reorganised and restructured this entire documentation category in collaboration with developers and customer-facing engineers. By grouping content into clear, goal-based sub-categories and incorporating customer feedback, the page now guides users straight to their specific workflow without overwhelming them on a single page.</p>
-							<ul class="actions stacked">
-								<li><a href="https://uk.mathworks.com/help/cloudcenter/containers.html" class="button" target="_blank">View Documentation</a></li>
-							</ul>
-						</div>
-					</section>
+							<!-- Sample 2: Containers Category Redesign -->
+							<article class="project-card accent-purple">
+								<div class="card-body">
+									<span class="card-tag">Docker &middot; Information Architecture</span>
+									<h3>MATLAB in Containers</h3>
+									<p><strong>The workflow:</strong> This landing page explains how to deploy MATLAB in Docker containers across desktop, server, and cloud environments, using either prebuilt images or custom setups.</p>
+									<p><strong>The user problem:</strong> Running software on different computers often causes setup problems because each machine has different settings. Containers solve this by packaging MATLAB with only the exact libraries it needs. With containers, users can run the exact same MATLAB setup on a laptop, a server, or the cloud, and plug MATLAB directly into automated testing (CI/CD) pipelines.</p>
+									<p><strong>My impact:</strong> I reorganised and restructured this entire documentation category in collaboration with developers and customer-facing engineers. By grouping content into clear, goal-based sub-categories and incorporating customer feedback, the page now guides users straight to their specific workflow without overwhelming them on a single page.</p>
+									<div class="card-footer">
+										<ul class="actions">
+											<li><a href="https://uk.mathworks.com/help/cloudcenter/containers.html" class="button small" target="_blank">View Documentation</a></li>
+										</ul>
+									</div>
+								</div>
+							</article>
 
-				<!-- Sample 3: Train Deep Learning Network on Cloud Center -->
-					<section class="spotlight2 style1 orient-right content-align-left">
-						<div class="content" style="background-color:#a6463b;">
-							<h2>Multi-GPU Deep Learning in the Cloud</h2>
-							<p><strong>The workflow:</strong> This tutorial shows how to train a deep learning network in MATLAB on an Amazon EC2 cloud instance using MathWorks Cloud Center. It walks through training on a single GPU, scaling up to multiple GPUs, adjusting training settings (like mini-batch size and learning rate) for multi-GPU speedups, and saving trained models to Amazon S3.</p>
-							<p><strong>The user problem:</strong> Training deep learning models on a personal laptop can take hours or days. By renting powerful cloud computers with multiple graphics cards (GPUs), users can train large models in a fraction of the time without buying expensive hardware.</p>
-							<p><strong>My impact:</strong> I ran the multi-GPU experiments in the cloud myself and translated concepts from deep learning, GPU hardware, parallel computing, and cloud storage into simple, step-by-step instructions.</p>
-							<ul class="actions stacked">
-								<li><a href="https://uk.mathworks.com/help/deeplearning/ug/train-network-on-cloud-center.html" class="button" target="_blank">View Documentation</a></li>
-							</ul>
-						</div>
-					</section>
+							<!-- Sample 3: Train Deep Learning Network on Cloud Center -->
+							<article class="project-card accent-coral">
+								<div class="card-body">
+									<span class="card-tag">Cloud Deep Learning &middot; AWS GPUs</span>
+									<h3>Multi-GPU Deep Learning in the Cloud</h3>
+									<p><strong>The workflow:</strong> This tutorial shows how to train a deep learning network in MATLAB on an Amazon EC2 cloud instance using MathWorks Cloud Center. It walks through training on a single GPU, scaling up to multiple GPUs, adjusting training settings (like mini-batch size and learning rate) for multi-GPU speedups, and saving trained models to Amazon S3.</p>
+									<p><strong>The user problem:</strong> Training deep learning models on a personal laptop can take hours or days. By renting powerful cloud computers with multiple graphics cards (GPUs), users can train large models in a fraction of the time without buying expensive hardware.</p>
+									<p><strong>My impact:</strong> I ran the multi-GPU experiments in the cloud myself and translated concepts from deep learning, GPU hardware, parallel computing, and cloud storage into simple, step-by-step instructions.</p>
+									<div class="card-footer">
+										<ul class="actions">
+											<li><a href="https://uk.mathworks.com/help/deeplearning/ug/train-network-on-cloud-center.html" class="button small" target="_blank">View Documentation</a></li>
+										</ul>
+									</div>
+								</div>
+							</article>
 
-				<!-- Sample 4: Install Updates, Toolboxes & Add-Ons in Containers + Video -->
-					<section class="spotlight2 style1 orient-left content-align-left">
-						<div class="content" style="background-color:#8c5823;">
-							<h2>Updating &amp; Customising MATLAB Containers (+ Video)</h2>
-							<p><strong>The workflow:</strong> This guide shows how to install updates, toolboxes, and add-ons inside a MATLAB container (either automatically with a Dockerfile and MATLAB Package Manager, or interactively through a remote desktop using VNC) and how to save the updated container for future use.</p>
-							<p><strong>The user problem:</strong> Prebuilt containers give users a fast starting point, but teams often need extra MATLAB toolboxes, updates, or add-ons for their specific project, and they want to save those changes so they do not have to reinstall them every time.</p>
-							<p><strong>My impact:</strong> Alongside writing the guide, I created an end-to-end documentation video to walk users visually through this workflow. I wrote the script, recorded my screen, and edited the final video from start to finish.</p>
-							<ul class="actions stacked">
-								<li><a href="https://uk.mathworks.com/help/cloudcenter/ug/install-updates-toolboxes-support-packages-and-add-ons-in-containers.html" class="button" target="_blank">View Documentation</a></li>
-							</ul>
-						</div>
-					</section>
+							<!-- Sample 4: Install Updates, Toolboxes & Add-Ons in Containers + Video -->
+							<article class="project-card accent-amber">
+								<div class="card-body">
+									<span class="card-tag">Video Production &middot; Container Workflows</span>
+									<h3>Updating &amp; Customising MATLAB Containers (+ Video)</h3>
+									<p><strong>The workflow:</strong> This guide shows how to install updates, toolboxes, and add-ons inside a MATLAB container (either automatically with a Dockerfile and MATLAB Package Manager, or interactively through a remote desktop using VNC) and how to save the updated container for future use.</p>
+									<p><strong>The user problem:</strong> Prebuilt containers give users a fast starting point, but teams often need extra MATLAB toolboxes, updates, or add-ons for their specific project, and they want to save those changes so they do not have to reinstall them every time.</p>
+									<p><strong>My impact:</strong> Alongside writing the guide, I created an end-to-end documentation video to walk users visually through this workflow. I wrote the script, recorded my screen, and edited the final video from start to finish.</p>
+									<div class="card-footer">
+										<ul class="actions">
+											<li><a href="https://uk.mathworks.com/help/cloudcenter/ug/install-updates-toolboxes-support-packages-and-add-ons-in-containers.html" class="button small" target="_blank">View Documentation</a></li>
+										</ul>
+									</div>
+								</div>
+							</article>
 
-				<!-- Sample 5: Create a Custom Amazon Machine Image (AMI) -->
-					<section class="spotlight2 style1 orient-right content-align-left">
-						<div class="content" style="background-color:#395591;">
-							<h2>Creating a Custom Cloud Image (AMI)</h2>
-							<p><strong>The workflow:</strong> This workflow explains how to start from a MathWorks base image, install custom libraries, drivers, or toolboxes, and generate a reusable Amazon Machine Image (AMI) for MathWorks Cloud Center.</p>
-							<p><strong>The user problem:</strong> When teams launch cloud computers regularly, installing the same custom toolboxes, drivers, and datasets from scratch wastes time. Creating a custom AMI lets users save a ready-to-use snapshot of their cloud computer and launch new machines from it in minutes.</p>
-							<p><strong>My impact:</strong> I tested the workflow hands-on and worked with developers, editors, and a UX writer across several review rounds to turn a complex cloud-administration process into simple, easy-to-follow steps.</p>
-							<ul class="actions stacked">
-								<li><a href="https://uk.mathworks.com/help/cloudcenter/ug/create-a-custom-amazon-machine-image.html" class="button" target="_blank">View Documentation</a></li>
-							</ul>
-						</div>
-					</section>
+							<!-- Sample 5: Create a Custom Amazon Machine Image (AMI) -->
+							<article class="project-card accent-blue">
+								<div class="card-body">
+									<span class="card-tag">AWS Infrastructure &middot; Cloud Admin</span>
+									<h3>Creating a Custom Cloud Image (AMI)</h3>
+									<p><strong>The workflow:</strong> This workflow explains how to start from a MathWorks base image, install custom libraries, drivers, or toolboxes, and generate a reusable Amazon Machine Image (AMI) for MathWorks Cloud Center.</p>
+									<p><strong>The user problem:</strong> When teams launch cloud computers regularly, installing the same custom toolboxes, drivers, and datasets from scratch wastes time. Creating a custom AMI lets users save a ready-to-use snapshot of their cloud computer and launch new machines from it in minutes.</p>
+									<p><strong>My impact:</strong> I tested the workflow hands-on and worked with developers, editors, and a UX writer across several review rounds to turn a complex cloud-administration process into simple, easy-to-follow steps.</p>
+									<div class="card-footer">
+										<ul class="actions">
+											<li><a href="https://uk.mathworks.com/help/cloudcenter/ug/create-a-custom-amazon-machine-image.html" class="button small" target="_blank">View Documentation</a></li>
+										</ul>
+									</div>
+								</div>
+							</article>
 
-				<!-- Sample 6: MathWorks Cloud Center UX & Documentation -->
-					<section class="spotlight2 style1 orient-left content-align-left">
-						<div class="content" style="background-color:#2d6d4e;">
-							<h2>MathWorks Cloud Center UX &amp; Documentation</h2>
-							<p><strong>The workflow:</strong> This documentation introduces MathWorks Cloud Center, a web application that lets users launch, manage, and connect to MATLAB and Simulink on Amazon Web Services (AWS) cloud resources.</p>
-							<p><strong>The user problem:</strong> Setting up cloud infrastructure manually requires configuring virtual machines, networking, storage, and security rules. Cloud Center simplifies this so engineers and researchers can start running MATLAB in the cloud in just a few clicks, while clear interface text helps prevent costly cloud-resource mistakes.</p>
-							<p><strong>My impact:</strong> I contributed designs, customer-journey maps, user feedback, and interface text (tooltips, warnings, and cost/deletion confirmations) to the UX of Cloud Center, wrote its documentation, and use usage analytics to keep cloud content focused on what users need.</p>
-							<ul class="actions stacked">
-								<li><a href="https://uk.mathworks.com/help/cloudcenter/mathworks-cloud-center.html" class="button" target="_blank">View Documentation</a></li>
-							</ul>
+							<!-- Sample 6: MathWorks Cloud Center UX & Documentation -->
+							<article class="project-card accent-sage">
+								<div class="card-body">
+									<span class="card-tag">Product UX &middot; Usage Analytics</span>
+									<h3>MathWorks Cloud Center UX &amp; Documentation</h3>
+									<p><strong>The workflow:</strong> This documentation introduces MathWorks Cloud Center, a web application that lets users launch, manage, and connect to MATLAB and Simulink on Amazon Web Services (AWS) cloud resources.</p>
+									<p><strong>The user problem:</strong> Setting up cloud infrastructure manually requires configuring virtual machines, networking, storage, and security rules. Cloud Center simplifies this so engineers and researchers can start running MATLAB in the cloud in just a few clicks, while clear interface text helps prevent costly cloud-resource mistakes.</p>
+									<p><strong>My impact:</strong> I contributed designs, customer-journey maps, user feedback, and interface text (tooltips, warnings, and cost/deletion confirmations) to the UX of Cloud Center, wrote its documentation, and use usage analytics to keep cloud content focused on what users need.</p>
+									<div class="card-footer">
+										<ul class="actions">
+											<li><a href="https://uk.mathworks.com/help/cloudcenter/mathworks-cloud-center.html" class="button small" target="_blank">View Documentation</a></li>
+										</ul>
+									</div>
+								</div>
+							</article>
+
 						</div>
 					</section>
 
